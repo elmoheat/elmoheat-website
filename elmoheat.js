@@ -1,7 +1,7 @@
 (function () {
-  var t = 'light';
-  try { t = localStorage.getItem('ocean-theme') || 'light'; } catch (e) {}
-  document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  /* الوضع الليلي فقط — لا يوجد وضع فاتح */
+  document.documentElement.setAttribute('data-theme', 'dark');
+  try { localStorage.removeItem('ocean-theme'); } catch (e) {}
 })();
 
 /* 2. بيانات المنيو — عدّل الأسعار من هنا فقط.
@@ -119,7 +119,7 @@ window.MENU = {
       "id": "tagen",
       "page": "tagen.html",
       "title": "الطواجن",
-      "cover": "categories/tagen.webp",
+      "cover": "tagen/mushakal.webp",
       "blurb": "طواجن جمبري وسي فود وملوخية بصوص أبيض أو أحمر.",
       "note": "طواجن فخار سخنة من الفرن",
       "cards": [
@@ -140,8 +140,8 @@ window.MENU = {
           "note": ""
         },
         {
-          "name": "طاجن بسيط",
-          "img": "tagen/basit.webp",
+          "name": "طاجن سبيط",
+          "img": "tagen/sobait.jpeg",
           "desc": "أبيض - أحمر",
           "prices": [150, 200],
           "serves": "",
@@ -154,13 +154,37 @@ window.MENU = {
           "prices": [200, 250],
           "serves": "",
           "note": ""
+        },
+        /* الجزء السفلي: "img" فارغ = مساحة صورة فارغة. لإضافة صورة لاحقًا اكتب مسارها مثل "tagen/name.webp" داخل مجلد images */
+        {
+          "name": "طاجن سي فود",
+          "img": "tagen/seafood.webp",
+          "desc": "",
+          "prices": [200],
+          "serves": "",
+          "note": "جندوفلي + فيلية + جمبري + سبيط",
+          "lower": true
+        },
+        {
+          "name": "طاجن ملوخيه بالجمبري",
+          "img": "tagen/mlokia with gam.webp",
+          "desc": "",
+          "prices": [120],
+          "serves": "",
+          "note": "",
+          "lower": true
+        },
+        {
+          "name": "طاجن ملوخيه ساده",
+          "img": "tagen/mlokhia.webp",
+          "desc": "",
+          "prices": [60],
+          "serves": "",
+          "note": "",
+          "lower": true
         }
       ],
-      "rows": [
-        { "name": "طاجن سي فود", "prices": [200], "note": "جندوفلي + فيلية + جمبري + سبيط" },
-        { "name": "طاجن ملوخيه بالجمبري", "prices": [120], "note": "" },
-        { "name": "طاجن ملوخيه ساده", "prices": [60], "note": "" }
-      ]
+      "rows": []
     },
     {
       "id": "soups",
@@ -309,26 +333,6 @@ window.MENU = {
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var root = document.documentElement, body = document.body;
 
-  /* ---------- الوضع الداكن/الفاتح ---------- */
-  var themeBtn = $('#theme');
-  function paintTheme(t) {
-    root.setAttribute('data-theme', t);
-    if (themeBtn) {
-      themeBtn.setAttribute('aria-pressed', String(t === 'dark'));
-      themeBtn.setAttribute('aria-label', t === 'dark' ? 'التبديل إلى الوضع الفاتح' : 'التبديل إلى الوضع الداكن');
-    }
-  }
-  paintTheme(root.getAttribute('data-theme') || 'light');
-  if (themeBtn) {
-    themeBtn.addEventListener('click', function () {
-      var t = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      root.classList.add('theme-anim');
-      paintTheme(t);
-      try { localStorage.setItem('ocean-theme', t); } catch (e) {}
-      setTimeout(function () { root.classList.remove('theme-anim'); }, 500);
-    });
-  }
-
   /* ---------- القائمة في الموبايل ---------- */
   var header = $('.site-header'), burger = $('#burger');
   function setNav(open) {
@@ -350,6 +354,17 @@ window.MENU = {
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
     topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  }
+
+  /* ---------- تفاعل اللوجو: توهج هادي عند اللمس/الضغط ---------- */
+  var heroLogo = $('.hero-logo');
+  if (heroLogo) {
+    heroLogo.addEventListener('pointerdown', function () {
+      heroLogo.classList.remove('is-glow');
+      void heroLogo.offsetWidth;
+      heroLogo.classList.add('is-glow');
+    }, { passive: true });
+    heroLogo.addEventListener('animationend', function () { heroLogo.classList.remove('is-glow'); });
   }
 
   /* ---------- أدوات المنيو ---------- */
@@ -380,9 +395,9 @@ window.MENU = {
       (r.note ? '<small>' + esc(r.note) + '</small>' : '') + '</span><span class="dots" aria-hidden="true"></span>' + price(r.prices) + '</li>';
   };
   var cardH = function (c) {
-    return '<article class="card" data-s="' + esc(norm(c.name + ' ' + c.desc)) + '">' +
-      '<div class="ph"><img src="images/' + c.img + '" alt="' + esc(c.name) + '" loading="lazy" width="420" height="315"></div>' +
-      '<div class="bd"><h3>' + esc(c.name) + '</h3><p class="desc">' + esc(c.desc) + (c.note ? ' — ' + esc(c.note) : '') + '</p>' +
+    return '<article class="card" data-s="' + esc(norm(c.name + ' ' + c.desc + ' ' + (c.note || ''))) + '">' +
+      '<div class="ph">' + (c.img ? '<img src="images/' + c.img + '" alt="' + esc(c.name) + '" loading="lazy" width="420" height="315">' : '') + '</div>' +
+      '<div class="bd"><h3>' + esc(c.name) + '</h3><p class="desc">' + esc(c.desc) + (c.note ? (c.desc ? ' — ' : '') + esc(c.note) : '') + '</p>' +
       '<div class="ft">' + (c.serves ? '<span class="tagl">' + esc(c.serves) + '</span>' : '<span></span>') + price(c.prices) + '</div></div></article>';
   };
   var catCardH = function (c) {
@@ -483,7 +498,10 @@ window.MENU = {
     });
 
     var html = '';
-    if (cat.cards.length) html += '<div class="cards">' + cat.cards.map(cardH).join('') + '</div>';
+    var upCards = cat.cards.filter(function (c) { return !c.lower; });
+    var lowCards = cat.cards.filter(function (c) { return c.lower; });
+    if (upCards.length) html += '<div class="cards">' + upCards.map(cardH).join('') + '</div>';
+    if (lowCards.length) html += '<div class="cards">' + lowCards.map(cardH).join('') + '</div>';
     if (cat.rows.length) html += '<div class="panel"><ul class="rows">' + cat.rows.map(function (r) { return rowH(r); }).join('') + '</ul></div>';
     if (box) box.innerHTML = html;
 
