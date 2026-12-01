@@ -1,5 +1,3 @@
-/* أسماك المحيط — elmoheat.css
-   الهوية مأخوذة من المنيو: خلفية فاتحة + بانرات زرقاء بشكل فرشاة + ذهبي/تركواز */
 
 :root {
     --blue: #0b3d91;
@@ -307,7 +305,6 @@ p {
 }
 
 /* أزرار الاتصال (tel:) — أخضر */
-/* أزرار الاتصال (tel:) — أخضر */
 .btn[href^="tel:"] {
     background: var(--call);
     border-color: var(--call);
@@ -368,7 +365,7 @@ p {
 .hero {
     position: relative;
     overflow: hidden;
-    padding: clamp(1.8rem,5vw,4rem) 0 clamp(2.5rem,6vw,5rem);
+    padding: clamp(1.5rem,4vw,3rem) 0 clamp(2.5rem,6vw,4.5rem);
     background: radial-gradient(900px 420px at 15% 0,rgba(23,166,200,.18),transparent 60%),var(--bg);
 }
 
@@ -386,9 +383,14 @@ p {
     position: relative;
     z-index: 1;
     display: grid;
-    grid-template-columns: 1.05fr 1fr;
-    gap: 2rem;
-    align-items: center;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    justify-items: center;
+    text-align: center;
+}
+
+.hero-grid > div:not(.hero-visual) {
+    max-width: 46rem;
 }
 
 .badge {
@@ -413,12 +415,14 @@ p {
 .lead {
     font-size: 1.15rem;
     color: var(--muted);
-    max-width: 34rem;
+    max-width: 38rem;
+    margin-inline: auto;
 }
 
 .cta {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: .8rem;
     margin: 1.6rem 0 1.2rem;
 }
@@ -426,6 +430,7 @@ p {
 .trust {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: .4rem 1.5rem;
     list-style: none;
     margin: 0;
@@ -448,7 +453,7 @@ p {
 .hero-visual {
     position: relative;
     width: 100%;
-    max-width: 570px;
+    max-width: 430px;
     aspect-ratio: 1;
     margin-inline: auto;
 }
@@ -476,7 +481,6 @@ p {
     object-position: center;
     transform: scale(1.03);
     filter: drop-shadow(0 22px 20px rgba(0,0,0,.5));
-  
 }
 
 .plate-wrap img.hero-logo {
@@ -540,12 +544,8 @@ p {
 }
 
 @media (max-width:900px) {
-    .hero-grid {
-        grid-template-columns: 1fr;
-    }
-
     .hero-visual {
-        max-width: 430px;
+        max-width: 360px;
     }
 }
 
@@ -814,15 +814,14 @@ p {
     place-items: center;
     padding: 1rem;
     box-shadow: 0 20px 40px -18px #000a;
-    
 }
 
 .pg-img img {
     width: 100%;
     height: 100%;
     object-fit: contain;
-   border-radius: 25%;
-   object-fit: cover;
+    border-radius: 25%;
+    object-fit: cover;
     transform: scale(1.30);
 }
 
@@ -1086,6 +1085,95 @@ body[data-cat=tagen] .cards {
 
 [data-theme=dark] .p.today {
     color: var(--gold);
+}
+
+/* عمودا ني وجاهز في قسم الأسماك فقط */
+.fish-head {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,400px),1fr));
+    column-gap: 3rem;
+    border-bottom: 1px solid var(--line);
+    padding: .35rem 0 .65rem;
+    margin-bottom: .2rem;
+}
+
+.fish-head-col {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .6rem;
+    font-weight: 800;
+    font-size: .92rem;
+    color: var(--muted);
+}
+
+.fish-head-col .fish-cols span {
+    display: inline-block;
+    background: var(--bg2);
+    color: var(--blue);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: .05rem .75rem;
+    font-size: .85rem;
+}
+
+[data-theme=dark] .fish-head-col .fish-cols span {
+    color: var(--gold);
+}
+
+@media (max-width:932px) {
+    .fish-head-col + .fish-head-col {
+        display: none;
+    }
+}
+
+.fish-cols {
+    display: grid;
+    grid-template-columns: repeat(2,5.6rem);
+    gap: .4rem;
+    align-items: center;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.fish-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.fish-col + .fish-col {
+    border-inline-start: 1px dashed var(--line);
+    padding-inline-start: .4rem;
+}
+
+.fish-sub {
+    font-family: 'Cairo',sans-serif;
+    font-size: .74rem;
+    font-weight: 800;
+    color: var(--muted);
+    line-height: 1.2;
+}
+
+.p.fish-na {
+    color: var(--muted);
+    opacity: .65;
+}
+
+@media (max-width:480px) {
+    .fish-cols {
+        grid-template-columns: repeat(2,4.4rem);
+        gap: .25rem;
+    }
+
+    .fish-cols .p {
+        font-size: 1.22rem;
+    }
+
+    .fish-cols .p small {
+        font-size: .7rem;
+    }
 }
 
 .empty {

@@ -18,21 +18,111 @@ window.MENU = {
       "note": "كل الأسعار حسب سعر اليوم",
       "cards": [],
       "rows": [
-        { "name": "بلطي", "prices": null, "note": "" },
-        { "name": "بوري", "prices": null, "note": "" },
-        { "name": "ماكريل", "prices": null, "note": "" },
-        { "name": "قاروص", "prices": null, "note": "" },
-        { "name": "دنيس", "prices": null, "note": "" },
-        { "name": "لوت", "prices": null, "note": "" },
-        { "name": "سلمون", "prices": null, "note": "" },
-        { "name": "وقار", "prices": null, "note": "" },
-        { "name": "هامور", "prices": null, "note": "" },
-        { "name": "دراك", "prices": null, "note": "" },
-        { "name": "ثعابين", "prices": null, "note": "" },
-        { "name": "مكرونة", "prices": null, "note": "" },
-        { "name": "مورجان", "prices": null, "note": "" },
-        { "name": "بربوني", "prices": null, "note": "" },
-        { "name": "بياض", "prices": null, "note": "" }
+        {
+          "name": "بلطي",
+          "raw": 105,
+          "ready": 170,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "بوري",
+          "raw": 270,
+          "ready": 330,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "ماكريل",
+          "raw": 350,
+          "ready": 400,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "قاروص",
+          "raw": 700,
+          "ready": 750,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "دنيس",
+          "raw": 750,
+          "ready": 800,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "لوت",
+          "raw": 390,
+          "ready": 450,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "سلمون",
+          "raw": 700,
+          "ready": 750,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "وقار",
+          "raw": 800,
+          "ready": 850,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "هامور",
+          "raw": 500,
+          "ready": 550,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "دراك",
+          "raw": 400,
+          "ready": 450,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "ثعابين",
+          "raw": 500,
+          "ready": 570,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "مكرونة",
+          "raw": 270,
+          "ready": 340,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "مورجان",
+          "raw": 250,
+          "ready": 300,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "بربوني",
+          "raw": 270,
+          "ready": 320,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "بياض",
+          "raw": 230,
+          "ready": 300,
+          "prices": null,
+          "note": ""
+        }
       ]
     },
     {
@@ -44,16 +134,76 @@ window.MENU = {
       "note": "كل الأسعار حسب سعر اليوم",
       "cards": [],
       "rows": [
-        { "name": "جمبري وسط", "prices": null, "note": "" },
-        { "name": "جمبري جامبو", "prices": null, "note": "" },
-        { "name": "جمبري سوبر جامبو", "prices": null, "note": "" },
-        { "name": "كابوريا", "prices": null, "note": "" },
-        { "name": "بلح بحر", "prices": null, "note": "" },
-        { "name": "جندوفلي", "prices": null, "note": "" },
-        { "name": "استاكوزا", "prices": null, "note": "" },
-        { "name": "بطارخ", "prices": null, "note": "" },
-        { "name": "سبيط", "prices": null, "note": "" },
-        { "name": "بيض سبيط", "prices": null, "note": "" }
+        {
+          "name": "جمبري وسط",
+          "raw": 700,
+          "ready": 750,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "جمبري جامبو",
+          "raw": 800,
+          "ready": 850,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "جمبري سوبر جامبو",
+          "raw": 1000,
+          "ready": 1100,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "كابوريا",
+          "raw": 200,
+          "ready": 250,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "بلح بحر",
+          "raw": 600,
+          "ready": 650,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "جندوفلي",
+          "raw": 200,
+          "ready": 250,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "استاكوزا",
+          "raw": null,
+          "ready": 2300,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "بطارخ",
+          "raw": 800,
+          "ready": 850,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "سبيط",
+          "raw": 480,
+          "ready": 550,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "بيض سبيط",
+          "raw": 900,
+          "ready": 950,
+          "prices": null,
+          "note": ""
+        }
       ]
     },
     {
@@ -195,12 +345,36 @@ window.MENU = {
       "note": "شوربة سخنة بتتبيلة المحيط",
       "cards": [],
       "rows": [
-        { "name": "شوربة سي فود كريمة", "prices": [150], "note": "" },
-        { "name": "شوربة سي فود مخلية", "prices": [150], "note": "" },
-        { "name": "شوربة جمبري", "prices": [150], "note": "صوص أبيض - أحمر" },
-        { "name": "شوربة سي فود ايطالي", "prices": [160], "note": "صوص أحمر - مشروم" },
-        { "name": "شوربة المحيط", "prices": [200], "note": "" },
-        { "name": "شوربة العريس", "prices": [250], "note": "جمبري + سبيط + بطارخ + كابوريا + بلح" }
+        {
+          "name": "شوربة سي فود كريمة",
+          "prices": [150],
+          "note": ""
+        },
+        {
+          "name": "شوربة سي فود مخلية",
+          "prices": [150],
+          "note": ""
+        },
+        {
+          "name": "شوربة جمبري",
+          "prices": [150],
+          "note": "صوص أبيض - أحمر"
+        },
+        {
+          "name": "شوربة سي فود ايطالي",
+          "prices": [160],
+          "note": "صوص أحمر - مشروم"
+        },
+        {
+          "name": "شوربة المحيط",
+          "prices": [200],
+          "note": ""
+        },
+        {
+          "name": "شوربة العريس",
+          "prices": [250],
+          "note": "جمبري + سبيط + بطارخ + كابوريا + بلح"
+        }
       ]
     },
     {
@@ -212,9 +386,27 @@ window.MENU = {
       "note": "كل الأسعار حسب سعر اليوم",
       "cards": [],
       "rows": [
-        { "name": "فلية قشر بياض", "prices": null, "note": "" },
-        { "name": "فلية جزال", "prices": null, "note": "" },
-        { "name": "فلية بلطي", "prices": null, "note": "" }
+        {
+          "name": "فلية قشر بياض",
+          "raw": 500,
+          "ready": 550,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "فلية جزال",
+          "raw": 380,
+          "ready": 420,
+          "prices": null,
+          "note": ""
+        },
+        {
+          "name": "فلية بلطي",
+          "raw": 250,
+          "ready": 300,
+          "prices": null,
+          "note": ""
+        }
       ]
     },
     {
@@ -226,11 +418,31 @@ window.MENU = {
       "note": "صوص أبيض أو أحمر",
       "cards": [],
       "rows": [
-        { "name": "مبقبقة جمبري", "prices": [300], "note": "" },
-        { "name": "مكرونة جمبري", "prices": [150, 175, 200], "note": "صوص أبيض - أحمر" },
-        { "name": "مكرونة سي فود", "prices": [175, 200], "note": "صوص أبيض - أحمر" },
-        { "name": "اسباجتي جمبري", "prices": [150, 180], "note": "صوص أبيض - أحمر" },
-        { "name": "مكرونة سادة", "prices": [60, 80, 100], "note": "أبيض - أحمر" }
+        {
+          "name": "مبقبقة جمبري",
+          "prices": [300],
+          "note": ""
+        },
+        {
+          "name": "مكرونة جمبري",
+          "prices": [150, 175, 200],
+          "note": "صوص أبيض - أحمر"
+        },
+        {
+          "name": "مكرونة سي فود",
+          "prices": [175, 200],
+          "note": "صوص أبيض - أحمر"
+        },
+        {
+          "name": "اسباجتي جمبري",
+          "prices": [150, 180],
+          "note": "صوص أبيض - أحمر"
+        },
+        {
+          "name": "مكرونة سادة",
+          "prices": [60, 80, 100],
+          "note": "أبيض - أحمر"
+        }
       ]
     },
     {
@@ -242,13 +454,41 @@ window.MENU = {
       "note": "أرز بأنواعه",
       "cards": [],
       "rows": [
-        { "name": "أرز صيادية", "prices": [30, 40], "note": "" },
-        { "name": "أرز كاري", "prices": [30, 40], "note": "" },
-        { "name": "أرز خلطة سي فود", "prices": [35, 45], "note": "" },
-        { "name": "أرز جمبري", "prices": [100, 140], "note": "" },
-        { "name": "أرز فيليه", "prices": [90, 120], "note": "" },
-        { "name": "أرز كبدة", "prices": [90, 120], "note": "" },
-        { "name": "أرز مشكل", "prices": [130, 170], "note": "جمبري + سبيط + فيلية" }
+        {
+          "name": "أرز صيادية",
+          "prices": [30, 40],
+          "note": ""
+        },
+        {
+          "name": "أرز كاري",
+          "prices": [30, 40],
+          "note": ""
+        },
+        {
+          "name": "أرز خلطة سي فود",
+          "prices": [35, 45],
+          "note": ""
+        },
+        {
+          "name": "أرز جمبري",
+          "prices": [100, 140],
+          "note": ""
+        },
+        {
+          "name": "أرز فيليه",
+          "prices": [90, 120],
+          "note": ""
+        },
+        {
+          "name": "أرز كبدة",
+          "prices": [90, 120],
+          "note": ""
+        },
+        {
+          "name": "أرز مشكل",
+          "prices": [130, 170],
+          "note": "جمبري + سبيط + فيلية"
+        }
       ]
     },
     {
@@ -269,10 +509,26 @@ window.MENU = {
         }
       ],
       "rows": [
-        { "name": "بلطي + أرز", "prices": [110], "note": "" },
-        { "name": "جمبري + أرز", "prices": [260, 280], "note": "" },
-        { "name": "فيلية + أرز", "prices": [95, 135], "note": "" },
-        { "name": "كبده + أرز", "prices": [90, 130], "note": "" }
+        {
+          "name": "بلطي + أرز",
+          "prices": [110],
+          "note": ""
+        },
+        {
+          "name": "جمبري + أرز",
+          "prices": [260, 280],
+          "note": ""
+        },
+        {
+          "name": "فيلية + أرز",
+          "prices": [95, 135],
+          "note": ""
+        },
+        {
+          "name": "كبده + أرز",
+          "prices": [90, 130],
+          "note": ""
+        }
       ]
     },
     {
@@ -284,10 +540,26 @@ window.MENU = {
       "note": "سندوتشات سخنة",
       "cards": [],
       "rows": [
-        { "name": "جمبري", "prices": [75, 90, 100], "note": "" },
-        { "name": "مخ", "prices": [80, 90, 100], "note": "" },
-        { "name": "كبده", "prices": [40, 50, 60], "note": "" },
-        { "name": "فيليه", "prices": [50, 60, 70], "note": "" }
+        {
+          "name": "جمبري",
+          "prices": [75, 90, 100],
+          "note": ""
+        },
+        {
+          "name": "مخ",
+          "prices": [80, 90, 100],
+          "note": ""
+        },
+        {
+          "name": "كبده",
+          "prices": [40, 50, 60],
+          "note": ""
+        },
+        {
+          "name": "فيليه",
+          "prices": [50, 60, 70],
+          "note": ""
+        }
       ]
     },
     {
@@ -299,9 +571,21 @@ window.MENU = {
       "note": "أطباق الكبده والمخ",
       "cards": [],
       "rows": [
-        { "name": "المخ", "prices": [850], "note": "" },
-        { "name": "كبده رده", "prices": [420], "note": "" },
-        { "name": "مشكل كبده ومخ", "prices": [620], "note": "" }
+        {
+          "name": "المخ",
+          "prices": [850],
+          "note": ""
+        },
+        {
+          "name": "كبده رده",
+          "prices": [420],
+          "note": ""
+        },
+        {
+          "name": "مشكل كبده ومخ",
+          "prices": [620],
+          "note": ""
+        }
       ]
     },
     {
@@ -313,14 +597,46 @@ window.MENU = {
       "note": "سلطات ومخللات",
       "cards": [],
       "rows": [
-        { "name": "سلطة طماطم", "prices": [20], "note": "" },
-        { "name": "سلطة طرشات", "prices": [25], "note": "" },
-        { "name": "باذنجان مخلل", "prices": [20], "note": "" },
-        { "name": "بابا غنوج", "prices": [20], "note": "" },
-        { "name": "خيار مخلل", "prices": [20], "note": "" },
-        { "name": "طماطم متبله", "prices": [20], "note": "" },
-        { "name": "بصل شرايح", "prices": [20], "note": "" },
-        { "name": "بطاطس مخلل", "prices": [20], "note": "" }
+        {
+          "name": "سلطة طماطم",
+          "prices": [20],
+          "note": ""
+        },
+        {
+          "name": "سلطة طرشات",
+          "prices": [25],
+          "note": ""
+        },
+        {
+          "name": "باذنجان مخلل",
+          "prices": [20],
+          "note": ""
+        },
+        {
+          "name": "بابا غنوج",
+          "prices": [20],
+          "note": ""
+        },
+        {
+          "name": "خيار مخلل",
+          "prices": [20],
+          "note": ""
+        },
+        {
+          "name": "طماطم متبله",
+          "prices": [20],
+          "note": ""
+        },
+        {
+          "name": "بصل شرايح",
+          "prices": [20],
+          "note": ""
+        },
+        {
+          "name": "بطاطس مخلل",
+          "prices": [20],
+          "note": ""
+        }
       ]
     }
   ]
@@ -389,10 +705,24 @@ window.MENU = {
       ? '<span class="p">' + p.join(' – ') + ' <small>جنيه</small></span>'
       : '<span class="p today">' + M.todayLabel + '</span>';
   };
+  var fishCell = function (val, label, showLabel) {
+    var sub = showLabel ? '<small class="fish-sub">' + label + '</small>' : '';
+    return val != null
+      ? '<span class="fish-col">' + sub + '<span class="p">' + val + ' <small>جنيه</small></span></span>'
+      : '<span class="fish-col">' + sub + '<span class="p fish-na" aria-label="غير محدد">—</span></span>';
+  };
+  var fishPrices = function (r, showLabels) {
+    return '<span class="fish-cols">' +
+      fishCell(r.raw, 'ني', showLabels) +
+      fishCell(r.ready, 'جاهز', showLabels) +
+      '</span>';
+  };
   var rowH = function (r, cat) {
+    var isFishSplit = r.raw != null || r.ready != null;
+    var priceHtml = isFishSplit ? fishPrices(r, Boolean(cat)) : price(r.prices);
     return '<li class="row" data-s="' + esc(norm(r.name + ' ' + (r.note || '') + (cat ? ' ' + cat.title : ''))) + '">' +
       '<span class="n">' + esc(r.name) + (cat ? '<a href="#' + cat.id + '" data-route="' + cat.id + '">' + esc(cat.title) + '</a>' : '') +
-      (r.note ? '<small>' + esc(r.note) + '</small>' : '') + '</span><span class="dots" aria-hidden="true"></span>' + price(r.prices) + '</li>';
+      (r.note ? '<small>' + esc(r.note) + '</small>' : '') + '</span><span class="dots" aria-hidden="true"></span>' + priceHtml + '</li>';
   };
   var cardH = function (c) {
     return '<article class="card" data-s="' + esc(norm(c.name + ' ' + c.desc + ' ' + (c.note || ''))) + '">' +
@@ -457,6 +787,8 @@ window.MENU = {
         el.hidden = !ok;
         if (ok) n++;
       });
+      var fh = $('.fish-head', box);
+      if (fh) fh.hidden = n === 0;
       if (none) none.hidden = n > 0;
       if (cnt) cnt.textContent = n + ' صنف';
     });
@@ -502,7 +834,10 @@ window.MENU = {
     var lowCards = cat.cards.filter(function (c) { return c.lower; });
     if (upCards.length) html += '<div class="cards">' + upCards.map(cardH).join('') + '</div>';
     if (lowCards.length) html += '<div class="cards">' + lowCards.map(cardH).join('') + '</div>';
-    if (cat.rows.length) html += '<div class="panel"><ul class="rows">' + cat.rows.map(function (r) { return rowH(r); }).join('') + '</ul></div>';
+    var fishHeadCol = '<div class="fish-head-col"><span>الصنف</span><span class="fish-cols"><span>ني</span><span>جاهز</span></span></div>';
+    var hasSplitCols = cat.rows.some(function (r) { return r.raw != null || r.ready != null; });
+    var fishHead = hasSplitCols ? '<div class="fish-head" aria-hidden="true">' + fishHeadCol + fishHeadCol + '</div>' : '';
+    if (cat.rows.length) html += '<div class="panel">' + fishHead + '<ul class="rows">' + cat.rows.map(function (r) { return rowH(r); }).join('') + '</ul></div>';
     if (box) box.innerHTML = html;
 
     currentCatItems = box ? $$('[data-s]', box) : [];
