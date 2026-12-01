@@ -827,11 +827,26 @@ p {
 
 @media (max-width:640px) {
     .pg-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr auto;
+        gap: 1rem;
+        padding: 1.4rem 0 1.8rem;
     }
 
     .pg-img {
-        display: none;
+        display: grid;
+        width: 115px;
+        height: 95px;
+        aspect-ratio: auto;
+        padding: .35rem;
+        overflow: hidden;
+    }
+
+    .pg-img img {
+        transform: scale(1.1);
+    }
+
+    .page-head h1 {
+        font-size: clamp(1.8rem, 6.5vw, 2.4rem);
     }
 }
 
