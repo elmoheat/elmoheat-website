@@ -377,37 +377,46 @@ window.MENU = {
         }
       ]
     },
-    {
+   {
       "id": "fillet",
       "page": "fillet.html",
       "title": "الفيلية",
       "cover": "categories/fillet.webp",
       "blurb": "فلية قشر بياض وجزال وبلطي، مشوية أو مقلية على طلبك.",
       "note": "كل الأسعار حسب سعر اليوم",
-      "cards": [],
-      "rows": [
+      "cards": [
         {
           "name": "فلية قشر بياض",
+          "img": "categories/bayad.webp",
+          "desc": "مشوي أو مقلي على طلبك",
           "raw": 500,
           "ready": 550,
           "prices": null,
+          "serves": "",
           "note": ""
         },
         {
           "name": "فلية جزال",
+          "img": "categories/jzel.webp",
+          "desc": "مشوي أو مقلي على طلبك",
           "raw": 380,
           "ready": 420,
           "prices": null,
+          "serves": "",
           "note": ""
         },
         {
           "name": "فلية بلطي",
+          "img": "categories/blty.webp",
+          "desc": "مشوي أو مقلي على طلبك",
           "raw": 250,
           "ready": 300,
           "prices": null,
+          "serves": "",
           "note": ""
         }
-      ]
+      ],
+      "rows": []
     },
     {
       "id": "pasta",
