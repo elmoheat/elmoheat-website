@@ -425,34 +425,74 @@ window.MENU = {
       "cover": "categories/pasta.webp",
       "blurb": "مبقبقة جمبري ومكرونة واسباجتي بالجمبري والسي فود.",
       "note": "صوص أبيض أو أحمر",
-      "cards": [],
-      "rows": [
+      "cards": [
         {
           "name": "مبقبقة جمبري",
+          "img": "categories/bkbk.webp",
+          "desc": "",
           "prices": [300],
+          "serves": "",
           "note": ""
         },
         {
           "name": "مكرونة جمبري",
+          "img": "categories/macarona gambary.webp",
+          "desc": "صوص أبيض",
           "prices": [150, 175, 200],
-          "note": "صوص أبيض - أحمر"
+          "serves": "",
+          "note": ""
         },
         {
-          "name": "مكرونة سي فود",
-          "prices": [175, 200],
-          "note": "صوص أبيض - أحمر"
+          "name": "مكرونة جمبري",
+          "img": "categories/gambary red.webp",
+          "desc": "صوص أحمر",
+          "prices": [150, 175, 200],
+          "serves": "",
+          "note": ""
+        },
+       
+        {
+          "name": "اسباجتي جمبري",
+          "img": "categories/spag w.webp",
+          "desc": "صوص أبيض",
+          "prices": [150, 180],
+          "serves": "",
+          "note": ""
         },
         {
           "name": "اسباجتي جمبري",
+          "img": "categories/spag r.webp",
+          "desc": "صوص أحمر",
           "prices": [150, 180],
-          "note": "صوص أبيض - أحمر"
+          "serves": "",
+          "note": ""
+        },
+        {
+          "name": "مكرونة سي فود",
+          "img": "categories/mac sea.webp",
+          "desc": "",
+          "prices": [175, 200],
+          "serves": "",
+          "note": ""
         },
         {
           "name": "مكرونة سادة",
+          "img": "categories/pasta w.webp",
+          "desc": "صوص أبيض",
           "prices": [60, 80, 100],
-          "note": "أبيض - أحمر"
+          "serves": "",
+          "note": ""
+        },
+        {
+          "name": "مكرونة سادة",
+          "img": "categories/pasta r.webp",
+          "desc": "صوص أحمر",
+          "prices": [60, 80, 100],
+          "serves": "",
+          "note": ""
         }
-      ]
+      ],
+      "rows": []
     },
     {
       "id": "rice",
@@ -733,11 +773,13 @@ window.MENU = {
       '<span class="n">' + esc(r.name) + (cat ? '<a href="#' + cat.id + '" data-route="' + cat.id + '">' + esc(cat.title) + '</a>' : '') +
       (r.note ? '<small>' + esc(r.note) + '</small>' : '') + '</span><span class="dots" aria-hidden="true"></span>' + priceHtml + '</li>';
   };
-  var cardH = function (c) {
+ var cardH = function (c) {
+    var isFishSplit = c.raw != null || c.ready != null;
+    var priceHtml = isFishSplit ? fishPrices(c, true) : price(c.prices);
     return '<article class="card" data-s="' + esc(norm(c.name + ' ' + c.desc + ' ' + (c.note || ''))) + '">' +
       '<div class="ph">' + (c.img ? '<img src="images/' + c.img + '" alt="' + esc(c.name) + '" loading="lazy" width="420" height="315">' : '') + '</div>' +
       '<div class="bd"><h3>' + esc(c.name) + '</h3><p class="desc">' + esc(c.desc) + (c.note ? (c.desc ? ' — ' : '') + esc(c.note) : '') + '</p>' +
-      '<div class="ft">' + (c.serves ? '<span class="tagl">' + esc(c.serves) + '</span>' : '<span></span>') + price(c.prices) + '</div></div></article>';
+      '<div class="ft">' + (c.serves ? '<span class="tagl">' + esc(c.serves) + '</span>' : '<span></span>') + priceHtml + '</div></div></article>';
   };
   var catCardH = function (c) {
     var totalItems = c.cards.length + c.rows.length;
